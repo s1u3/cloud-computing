@@ -1,0 +1,8 @@
+Lab2/
+CC.zip
+CC/
+Lab/
+terraform-m-containers/
+.terraform/
+*.tfstate.backup
+
